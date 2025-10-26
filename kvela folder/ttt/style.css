@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background: none;
+    border: none;
+    list-style: none;
+    text-decoration: none;
+}
+
+
+button,input{
+    cursor: pointer;
+}
+
+section{
+    padding: 40px;
+    min-height: 100vh;
+    background-color: rgb(red, green, blue);
+}
+
+.content{
+    min-height: 80vh;
+    
+}
+
+.imgleft{
+    background-image: url(https://unsplash.com/photos/landscape-photography-of-empty-deset--FKhxUvwImw?utm_content=creditShareLink&utm_medium=referral&utm_source=unsplash);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    border-radius: 12px;
+
+    padding: 20px;
+    display: flex;
+
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.rightform{
+    width: 50%;
+}
+
+.imgleft div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+h3{
+    color: white;
+    text-align: center;
+    line-height: 150%;
+    max-width: 200px;
+
+    font-family: ;
+}
+
+.imgLeft div button{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 12px;
+    color: white;
+    border-radius: 32px;
+    background-color: rgba(red, green, blue, alpha);
+}
+
+.imgLeft div button svg{
+
+}
+
+form button{
+
+}

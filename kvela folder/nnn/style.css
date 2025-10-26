@@ -1,0 +1,100 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    background: none;
+    border: none;
+}
+
+button,
+input {
+    cursor: pointer;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.swastica {
+    display: flex;
+    justify-content: center;
+    border: 1px solid #ff0000;
+    align-items: center;
+    height: 100vh;
+
+    background-color: #ff0000;
+}
+
+.swastica img {
+    max-width: 200px;
+    animation-name: rotation;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-delay: 0;
+
+    animation-timing-function: linear;
+
+    animation: rotation 1s linear 0 infinite;
+
+
+}
+
+
+@keyframes rotation {
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.heart {
+    background: black;
+}
+
+.heart img {
+    max-width: 200px;
+    animation: beating 1s linear 0s infinite;
+
+}
+
+@keyframes beating {
+
+    0% {
+        transform: scale(1);
+        rotateY(0deg) margin-top: 20px;
+    }
+
+    20% {
+        transform: scale(1.2);
+        rotateY(-50deg) margin-top: 20px;
+    }
+
+    40% {
+        transform: scale(1);
+        rotateY (-20deg) margin-top: 30px;
+    }
+
+    60% {
+        transform: scale(1.2);
+        rotateY(30deg) margin-top: 0px;
+    }
+
+    80% {
+        transform: scale(1.05);
+        rotateY(-20deg) margin-top: 30px;
+    }
+
+    100% {
+        transform: scale(1);
+        rotateY(0deg) margin-top: ;
+    }
+
+
+}

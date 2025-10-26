@@ -1,0 +1,110 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    background: none;
+    list-style: none;
+    border: none;
+}
+
+button,
+input {
+    cursor: pointer;
+}
+
+img{
+    width: 100%;
+}
+
+
+body {
+    background: url(https://oceanpets.netlify.app/imgs/bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+header nav {
+    display: flex;
+    gap: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 40px;
+
+}
+
+nav a {
+    color: white;
+}
+
+.Oceanpets a {
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
+
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* border: 10px solid green; */
+}
+
+.content {
+    display: flex;
+    /* border: 10px solid red; */
+    gap: 32px;
+    align-items: center;
+    justify-content: flex-start;
+    max-width: 1280px;
+}
+
+.content-text {
+    /* border: 10px solid blue; */
+
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: flex-start;
+
+    color: white;
+
+    font-size: 20px;
+}
+
+
+button {
+    color: white;
+
+   background-color: rgb(202, 155, 37);
+    padding: 15px 30px;
+    border-radius: 6px;
+  
+}
+
+svg {
+    width: 20px;
+
+
+}
+
+/* .content img {
+    border: 10px solid yellow;
+} */
+
+
+@media screen and (max-width:1080px) {
+
+    .content {
+        flex-direction: column;
+    }
+} 

@@ -1,0 +1,129 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    background: none;
+    border: none;
+}
+
+button,
+input {
+    cursor: pointer;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.swastica {
+    background-color: #DE0000;
+
+}
+
+.swastica img {
+    max-width: 200px;
+    animation: rotation 1s linear 0s infinite;
+}
+
+
+@keyframes rotation {
+
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+
+        transform: rotate(360deg);
+    }
+
+}
+
+
+.heart {
+    background-color: black;
+}
+
+.heart img {
+    max-width: 150px;
+    animation: beating 1s linear 0s infinite;
+}
+
+
+@keyframes beating {
+
+    0% {
+        transform: scale(1) rotateY(0deg);
+        margin-top: 0;
+
+    }
+
+    20% {
+        transform: scale(1.2) rotateY(-50deg);
+        margin-top: 20px;
+    }
+
+    40% {
+        transform: scale(1) rotateY(-20deg);
+        margin-top: -30px;
+    }
+
+    60% {
+        transform: scale(1.2) rotateY(30deg);
+        margin-top: 0px;
+    }
+
+    70% {
+        transform: scale(1) rotateY(-20deg);
+        margin-top: 30px;
+    }
+
+    100% {
+        transform: scale(1) rotateY(0deg);
+        margin-top: 0px;
+    }
+
+}
+
+
+.clock_container {
+    background: black;
+}
+
+.clock {
+    width: 300px;
+    height: 300px;
+    border: 3px solid rgb(223, 223, 223);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.arrow {
+    width: 3px;
+    height: 50%;
+    background-color: white;
+    animation: clockwise 60s linear 0s infinite ;
+    transform-origin: bottom;
+}
+
+
+@keyframes clockwise {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+
+    to {
+        transform: rotate(360deg);
+
+    }
+}

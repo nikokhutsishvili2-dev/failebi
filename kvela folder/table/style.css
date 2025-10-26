@@ -1,0 +1,91 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    background: none;
+    border: none;
+}
+
+button,
+input {
+    cursor: pointer;
+}
+
+img {
+    width: 100%;
+}
+
+section {
+    max-width: 1280px;
+    padding: 40px;
+    margin: auto
+}
+
+
+table,
+tr,
+td,
+th {
+
+    border-collapse: collapse;
+    border: 2px solid black;
+}
+
+thead {
+    background-color: gray;
+}
+
+td {
+    padding: 20px 0px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    
+}
+
+td img {
+    max-width: 120px;
+}
+
+.mapouter {
+    position: relative;
+    text-align: right;
+    width: 100%;
+    height: 400px;
+}
+
+.gmap_canvas {
+    overflow: hidden;
+    background: none !important;
+    width: 100%;
+    height: 400px;
+}
+
+.gmap_iframe {
+    width: 600px !important;
+    height: 400px !important;
+}
+
+.blue {
+    background-color: rgb(48, 48, 236);
+}
+
+.ligth-blue {
+    background-color: lightblue;
+}
+
+.pink {
+    background-color: pink;
+}
+
+.dark-pink {
+    background-color: darkmagenta;
+}
+
+.green {
+    background-color: greenyellow;
+}
+
+.orange {
+    background-color: orangered;
+}

@@ -1,0 +1,58 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background: none;
+    list-style: none;
+    text-decoration: none;
+
+}
+
+button,
+input {
+    cursor: pointer;
+}
+
+body{
+    background-color: #f4f5ff;
+}
+
+
+header {
+
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav {
+    display: flex;
+    gap: 200px;
+
+}
+
+header nav a {
+    color: black;
+    font-size: 24px;
+    gap: 16px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+
+}
+
+
+header p{
+    color: brown;
+    font-size: 24px; 
+}
+
+header p a{
+    color: brown;
+}
+
+h1{
+    display: flex;
+    flex-direction: column;
+}

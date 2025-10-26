@@ -1,0 +1,81 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  background: none;
+  border: none;
+}
+
+button,
+input {
+  cursor: pointer;
+}
+
+body {
+  background-image: url(https://media3.giphy.com/media/128Ygie2wLdH5m/200w.webp?cid=ecf05e47y9dnmdkkr9fyhu7shus4lbz1fmnhi12m5yfvoest&ep=v1_gifs_search&rid=200w.webp&ct=g);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+img{
+    width: 100%;
+    
+}
+
+
+section{
+    display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+
+div{
+    max-width: 200px;
+    
+}
+
+.card{
+    max-width: 200px;
+}
+
+.card img{
+    border-radius: 12px 12px 0 0;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.info{
+    padding: 20px;
+    background-color: rgba(rgba(255, 0, 0, 0.459), green, blue, alpha));
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    border-radius: 0 0 12px 12px;
+    backdrop-filter: blur (12px);
+    
+}
+
+
+.btn{
+    background-color: green;
+    width: 100%;
+    padding: 20px;
+    border-radius: 12px;
+    color: white;
+}
+
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+}
+
+p{
+    color: white;
+}

@@ -1,0 +1,61 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+    background: none;
+    border: none;
+}
+
+input,
+button {
+    cursor: pointer;
+}
+
+
+section {
+    border: 10px solid black;
+    width: 70%;
+    min-height: 100vh;
+    margin: auto;
+
+
+
+
+}
+
+
+.container {
+  
+
+
+}
+
+.white {
+    border: 10px solid black;
+    width: 30%;
+    min-height: 35vh;
+    background-color: white;
+}
+
+.middle-white {
+    border: 10px solid black;
+    width: 30%;
+    min-height: 35vh;
+    background-color: white;
+}
+
+.blue {
+    border: 10px solid black;
+    width: 30%;
+    min-height: 27.8vh;
+    background-color: blue;
+}
+
+.red {
+    border: 10px solid black;
+    width: 30%;
+    min-height: 27.8vh;
+    background-color: blue;
+}

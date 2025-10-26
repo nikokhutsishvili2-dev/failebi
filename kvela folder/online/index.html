@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            text-decoration: none;
+
+        }
+
+        img {
+            width: 100%;
+
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 32px;
+            padding: 40px;
+
+        }
+
+        .container div {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .container div button {
+            padding: 6px 12px;
+            border: 1px solid black;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .container div button:hover {
+            background: black;
+            color: white;
+
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <div class="container"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

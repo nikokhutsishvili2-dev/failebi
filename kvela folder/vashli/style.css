@@ -1,0 +1,171 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background: none;
+    border: none;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+
+}
+
+button,
+input {
+    cursor: pointer;
+
+}
+
+
+
+section {
+    min-height: 100vh;
+    background-color: rgb(0, 89, 0);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px;
+}
+
+.main {
+    background-color: wheat;
+    max-width: 700px;
+    width: 100%;
+
+    display: flex;
+    gap: 20px;
+    padding: 64px;
+
+    justify-content: flex-end;
+
+    position: relative;
+    border-radius: 12px;
+}
+
+
+
+.content {
+    width: 50%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+
+
+}
+
+.content p {
+    color: red;
+}
+
+.content p span {
+    font-size: 52px;
+}
+
+.content button {
+    background-color: rgb(202, 0, 0);
+    border-radius: 6px;
+    padding: 12px 32px;
+    color: white;
+    transition: 0.3s;
+}
+
+
+.content button:hover {
+    background-color: rgb(143, 0, 0);
+
+}
+
+ul {
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+
+}
+
+::marker {
+    color: rgb(123, 0, 0);
+}
+
+::selection {
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+.card {
+    background-color: rgb(21, 139, 0);
+    border-radius: 20px;
+
+    position: absolute;
+
+    width: 32%;
+    z-index: 999999;
+    top: 50%;
+    left: -40px;
+    height: 80%;
+
+    transform: translateY(-50%);
+
+
+
+    box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+.card-child {
+    position: relative;
+    width: 100%;
+    height: 100%;
+
+}
+
+.card img {
+    position: absolute;
+    height: 80%;
+    left: -80px;
+
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.p p{
+    color: black;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.one img {
+    width: 40px;
+    border: 1px solid black;
+    border-radius: 6px;
+
+}
+
+.two img{
+    width: 50px;
+}
+
+.three img{
+       width: 40px;
+}
+.four img {
+    width: 70px;
+
+}
+
+.o p{
+    color: rgb(39, 38, 38);
+}
